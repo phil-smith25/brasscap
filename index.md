@@ -1,6 +1,6 @@
-# GNSS Tracker
+# BrassCap
 
-GNSS Tracker turns an iPhone or iPad and a u-blox F9P or X20 GNSS receiver into a
+BrassCap turns an iPhone or iPad and a u-blox F9P or X20 GNSS receiver into a
 centimeter-level positioning and navigation system.
 
 ## Receivers tested
@@ -14,6 +14,6 @@ Tried a different receiver? Please tell us how well it worked: see
 
 - [Support](support.html)
 - [Privacy Policy](privacy-policy.html)
-- [User Manual (ePub)](GNSS-Tracker-User-Manual.epub)
+- [User Manual (ePub)](BrassCap-User-Manual.epub)
 
 Contact: [gnsstracker.support@icloud.com](mailto:gnsstracker.support@icloud.com)

@@ -1,8 +1,8 @@
-# GNSS Tracker — Privacy Policy
+# BrassCap — Privacy Policy
 
 *Effective 24 December 2026*
 
-GNSS Tracker does not collect, store or share your personal data. There is no account,
+BrassCap does not collect, store or share your personal data. There is no account,
 no advertising, no analytics and no tracking, and the developer runs no servers that
 receive data from the app.
 

@@ -1,6 +1,6 @@
-# GNSS Tracker — Support
+# BrassCap — Support
 
-GNSS Tracker turns an iPhone or iPad and a u-blox F9P or X20 GNSS receiver into a
+BrassCap turns an iPhone or iPad and a u-blox F9P or X20 GNSS receiver into a
 centimeter-level positioning and navigation system.
 
 ## Try it first
@@ -11,7 +11,7 @@ through the map, speedometer, Sky, Spectrum and Bars views.
 ## What you need for live use
 
 - One of the u-blox receivers listed below, and a multi-band antenna that covers its bands
-- The GNSS Tracker Bluetooth bridge: an ESP32-C6 board running the bridge firmware, wired
+- The BrassCap Bluetooth bridge: an ESP32-C6 board running the bridge firmware, wired
   to the receiver (tested on the **SparkFun Qwiic Dev ESP32-C6**)
 - For centimeter accuracy, an RTK correction source (NTRIP caster) within about 30–50 km
   that broadcasts the same bands as your receiver
@@ -20,7 +20,7 @@ through the map, speedometer, Sky, Spectrum and Bars views.
 
 ### Tested by us
 
-These are the exact receivers GNSS Tracker has been tested with:
+These are the exact receivers BrassCap has been tested with:
 
 | Receiver board | Module | Bands | Firmware tested | Result |
 |---|---|---|---|---|
@@ -48,13 +48,13 @@ Receivers that users report working well are added here.
 ## Manual
 
 The **User Manual** covers wiring, firmware, receiver setup, choosing a correction
-source, every screen and setting, and troubleshooting. [Download the User Manual (ePub, opens in Apple Books)](GNSS-Tracker-User-Manual.epub)
+source, every screen and setting, and troubleshooting. [Download the User Manual (ePub, opens in Apple Books)](BrassCap-User-Manual.epub)
 
 ## Common questions
 
 **The map says "Acquiring position…"**
 The app isn't receiving data from a receiver. Check that the bridge is powered and that
-Bluetooth is on and allowed for GNSS Tracker (Settings → Privacy & Security →
+Bluetooth is on and allowed for BrassCap (Settings → Privacy & Security →
 Bluetooth). The antenna also needs a clear view of the sky.
 
 **I never get RTK FIXED.**
